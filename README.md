@@ -52,7 +52,7 @@ git clone <YOUR_FRONTEND_REPOSITORY_URL>
 Navigate to the project directory:
 
 ```bash
-cd spendsensewebapp
+cd spendsense-webapp
 ```
 
 ### 2. Install dependencies
@@ -114,12 +114,9 @@ spendsense-frontend/
 │   ├── context/
 │   ├── hooks/
 │   ├── pages/
-│   ├── services/
-│   ├── utils/
+│   ├── util/
 │   ├── App.jsx
 │   └── main.jsx
-│
-├── screenshots/
 │
 ├── .gitignore
 ├── index.html
