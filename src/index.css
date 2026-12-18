@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+body {
+  font-family: "Work Sans", sans-serif;
+  background-color: #fbfbfc;
+  overflow-x: hidden;
+}
+
+.card {
+  /* border: 1px solid #bebebec3; */
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.btn-gray{
+  background-color: #e4e4e4;
+  cursor: pointer;
+  padding: calc(var(--spacing) * 2);
+}
+
+.btn-gray:hover{
+  background-color: #ececec;
+}
